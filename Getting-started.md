@@ -18,15 +18,15 @@ In this article, we will cover instructions for setting up and enabling the chat
 
 ### 2. Download the current version of the widget to configure the web chat.
 
-- From the [releases](../releases) page
+- From the [releases](https://github.com/pointofpresence/gittestsimple/releases) page
 
-- Go to the [main page](../) -> click `Code` -> click `Download ZIP`
+- Go to the [main page](https://github.com/pointofpresence/gittestsimple) -> click `Code` -> click `Download ZIP`
 
 **Important: the widget version cannot be more recent than the version of the app backend**
 
-### 3. Place the widget file `***.min.js` in the root or any directory of your site.
+### 3. Place the widget file `threadswidget-5.2.0.min.js` in the root or any directory of your site.
 
-### 4. Download the sample configuration file [`settings.json`](../blob/master/examples/Standard/settings.json)
+### 4. Download the sample configuration file [`settings.json`](https://github.com/pointofpresence/gittestsimple/tree/master/examples/Standard/settings.json)
 
 Place the `settings.json` file in the same directory where the web chat is located.
 You configure all widget settings in this file. You will need to specify the path to it later when initializing the widget (step 9).
@@ -39,7 +39,7 @@ Go to the `skin` section. In the sample file, the parameters define the colors o
 
 | Field             | Description                                                                                                    | Default value     |
 | ----------------- | -------------------------------------------------------------------------------------------------------------- | ----------------- |
-| `name`            | Name of the appearance theme. The following ones are available: <br>`mfms`, `threadsim`, `halcyon`, `adaptive` | `"threadsim"`     |
+| `name`            | Name of the appearance theme. The following ones are available: <br />`mfms`, `threadsim`, `halcyon`, `adaptive` | `"threadsim"`     |
 | `width`           | Widget width                                                                                                   | `"366px"`         |
 | `height`          | Widget height                                                                                                  | `"420px"`         |
 | `colorMain`       | Main base color                                                                                                | `"#008aff"`       |
@@ -52,30 +52,30 @@ Go to the `skin` section. In the sample file, the parameters define the colors o
 <table>
 <tr>
     <td>
-        <img src="assets/en/chat-colors.png">
+        <img src="assets/en/chat-colors.png" />
     </td>
     <td valign="top">
-        <b>colorMain</b><br>
-        1: Client's message background<br>
-        2: Background of the message input field<br>
-        <br>
-        <b>colorSecond</b><br>
-        3: Background of the attachment preview area<br>
-        <br>
-        <b>colorLines</b><br>
-        4: Agent's message background<br>
-        <br>
-        <b>colorSubText</b><br>
-        5: Color of the close button<br>
-        6: Color of system messages<br>
-        <br>
-        <b>colorText</b><br>
-        7: Color of the header text<br>
-        <br>
-        <b>colorBackground</b><br>
-        8: Widget background color<br>
-        9: Text color of the attachment preview area<br>
-        10: Text color of message input field<br>
+        <b>colorMain</b><br />
+        1: Client's message background<br />
+        2: Background of the message input field<br />
+        <br />
+        <b>colorSecond</b><br />
+        3: Background of the attachment preview area<br />
+        <br />
+        <b>colorLines</b><br />
+        4: Agent's message background<br />
+        <br />
+        <b>colorSubText</b><br />
+        5: Color of the close button<br />
+        6: Color of system messages<br />
+        <br />
+        <b>colorText</b><br />
+        7: Color of the header text<br />
+        <br />
+        <b>colorBackground</b><br />
+        8: Widget background color<br />
+        9: Text color of the attachment preview area<br />
+        10: Text color of message input field<br />
     </td>
 </tr>
 </table>
@@ -118,7 +118,7 @@ The app's service worker config will remain available on the **General** tab of 
 
 </details>
 
-1. Download [firebase-messaging-sw.js](../tree/master/examples/Standard/firebase-messaging-sw.js).
+1. Download [firebase-messaging-sw.js](https://github.com/pointofpresence/gittestsimple/tree/master/examples/Standard/firebase-messaging-sw.js).
 
 2. Configure the file. In `config`, specify the parameters of service worker for the widget:
 
@@ -151,7 +151,7 @@ The app's service worker config will remain available on the **General** tab of 
 
 5. Place the `firebase-messaging-sw.js` file in the root of the website. This script must be available here: `http(s)://****/firebase-messaging-sw.js` (where `****` is the domain that is being configured).
 
-### 8. Download the [web-notification-sw.js](../tree/master/examples/Standard/web-notification-sw.js) file.
+### 8. Download the [web-notification-sw.js](https://github.com/pointofpresence/gittestsimple/tree/master/examples/Standard/web-notification-sw.js) file.
 
 Place the `web-notification-sw.js` file in the root of the website. This script must be available here: `http(s)://****/web-notification-sw.js` (where `****` is the domain that is being configured).
 This is required for the browser web notifications about new messages in the widget to operate properly.
@@ -161,7 +161,7 @@ This is required for the browser web notifications about new messages in the wid
 1. Enable the widget:
 To place the chat widget on the page where it will be displayed, add the following initialization code before the closing `</body>` tag:
 
-  ```javascript
+  ```html
   <!-- BEGIN CHAT {literal} -->
   <script type="text/javascript">
   !function(e,n){"use strict";function a(e,t){const n=setInterval(function(){ThreadsWidget&&!ThreadsWidget.isDummy&&(clearInterval(n),ThreadsWidget[e]&&ThreadsWidget[e].apply(void 0,t))},100)}window.ThreadsWidget={},e=e||"/settings.json",ThreadsWidget.isDummy=!0,["hideInvite","version","commitHash","showChat","hideChat","onHideChat","onScenarios","onLoad","on"].forEach(t=>{ThreadsWidget[t]=(...e)=>{a(t,e)}});i=new XMLHttpRequest;var i,t=function(e,t,n,a){i.onreadystatechange=function(){if(4===i.readyState)if(200===this.status)n(i.response);else{if("function"!=typeof a)throw new Error(i.response);a(i)}},i.open(e,t),i.send()};function o(t){t.webchat&&(t.webchat.filename=t.filename),n&&"string"==typeof n&&(t.webchat.currentLocale=n),n&&"object"==typeof n&&(n.locale&&"string"==typeof n.locale&&(t.webchat.currentLocale=n.locale),n.unavailable&&"boolean"==typeof n.unavailable&&(t.webchat.isUnavailableOnStart=n.unavailable));try{sessionStorage.setItem("__threadsWidget",JSON.stringify(t.webchat))}catch(e){window.__threadsWidget=JSON.stringify(t.webchat)}var e;t.filename?((e=document.createElement("script")).type="text/javascript",e.async=!0,e.src=t.filename,(t=document.getElementsByTagName("script")[0])?t.parentNode.insertBefore(e,t):document.body.appendChild(e)):console.error("Invalid bundle")}function s(){t("GET",e+"?rnd="+Math.random(),function(e){e=JSON.parse(e);o(e)})}"complete"===document.readyState?s():window.addEventListener("DOMContentLoaded",s,!1)}("settings.json",{});
@@ -181,7 +181,7 @@ To place the chat widget on the page where it will be displayed, add the followi
 
 The following is an example of the file directory:
 
-![](assets/en/dir-example.png)
+![Directory](assets/en/dir-example.png)
 
 ### 10. Open the page on your website.
 

@@ -104,7 +104,7 @@ The final value of the key is an object that contains `language code`: `values f
 |12|`ChatMessage.downloadError`|Error message on saving an attachment
 |13|`ChatMessage.sendError`|undefined
 
-![Widget chat area (1)](assets/en/locale_Common_1.png)
+![Widget chat area](assets/en/locale_Common.png)
 
 
 #### Welcome form and feedback form
@@ -123,7 +123,7 @@ The final value of the key is an object that contains `language code`: `values f
 |10|`ChatWelcome.inactivityForm.sent`|Feedback form: notification after the message is sent
 |11|`ChatWelcome.inactivityForm.sendMessage`|Feedback form: send button
 
-![Welcome form and feedback form (1)](assets/en/locale_Forms_1.png)
+![Welcome form and feedback form](assets/en/locale_Forms.png)
 
 
 #### Chat header
@@ -136,7 +136,7 @@ The final value of the key is an object that contains `language code`: `values f
 |4|`ChatHeader.operatorSubTitle`|A client has an active thread, a bot or an agent have been already assigned. The agent's role or other information is displayed.
 |5|`ChatHeader.inactive`|The chat is unavailable
 
-![Chat header (1)](assets/en/locale_ChatHeader_1.png)
+![Chat header](assets/en/locale_ChatHeader.png)
 
 
 #### Rating requests
@@ -148,7 +148,7 @@ The final value of the key is an object that contains `language code`: `values f
 |3|`ChatEndPoll.continue`|Text of the client's response to the request - suggestion to continue the dialog
 |4|`ChatEndPoll.close`|Text of the client's response to the request - suggestion to finish the dialog
 
-![Rating requests (1)](assets/en/locale_ChatPoll_1.png)
+![Rating requests](assets/en/locale_ChatPoll.png)
 
 
 #### Message input field
@@ -162,7 +162,7 @@ The final value of the key is an object that contains `language code`: `values f
 |5|`ChatInput.attachments.uploaded`|Message that states the attachment is ready to be sent
 |6|`ChatInput.attachments.error`|Attachment upload error
 
-![Message input field (1)](assets/en/locale_ChatInput_1.png)
+![Message input field](assets/en/locale_ChatInput.png)
 
 
 #### Client notifications
@@ -175,7 +175,7 @@ The final value of the key is an object that contains `language code`: `values f
 |4|`WebNotifications.new`|New message web notification
 |5|`WebNotifications.attachments`|New attachment web notification
 
-![Client notifications (1)](assets/en/locale_Notifications_1.png)
+![Client notifications](assets/en/locale_Notifications.png)
 
 
 #### Microphone access warning
@@ -186,7 +186,7 @@ The final value of the key is an object that contains `language code`: `values f
 |2|`MicrophoneAccessModal.text`|Microphone access warning (sub-header)
 |3|`MicrophoneAccessModal.button`|Microphone access warning (button)
 
-![Microphone access warning (1)](assets/en/locale_MicrophoneAccessModal_1.png)
+![Microphone access warning](assets/en/locale_MicrophoneAccessModal.png)
 
 
 #### Emoji window localization
@@ -202,7 +202,7 @@ The final value of the key is an object that contains `language code`: `values f
 |7|`Emoji.objects`|The **Objects** tab
 |8|`Emoji.symbols`|The **Symbols** tab
 
-![Emoji window localization (1)](assets/en/locale_Emoji_1.png)
+![Emoji window localization](assets/en/locale_Emoji.png)
 
 
 
