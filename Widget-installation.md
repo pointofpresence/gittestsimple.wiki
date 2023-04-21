@@ -14,7 +14,7 @@ On the web page where you want the chat to be displayed, add the following code 
 ```html
 <!-- BEGIN CHAT {literal} -->
 <script type="text/javascript">
-  !function(e,n){"use strict";function a(e,t){const n=setInterval(function(){ThreadsWidget&&!ThreadsWidget.isDummy&&(clearInterval(n),ThreadsWidget[e]&&ThreadsWidget[e].apply(void 0,t))},100)}window.ThreadsWidget={},e=e||"/settings.json",ThreadsWidget.isDummy=!0,["hideInvite","version","commitHash","showChat","hideChat","onHideChat","onScenarios","onLoad","on"].forEach(t=>{ThreadsWidget[t]=(...e)=>{a(t,e)}});i=new XMLHttpRequest;var i,t=function(e,t,n,a){i.onreadystatechange=function(){if(4===i.readyState)if(200===this.status)n(i.response);else{if("function"!=typeof a)throw new Error(i.response);a(i)}},i.open(e,t),i.send()};function o(t){t.webchat&&(t.webchat.filename=t.filename),n&&"string"==typeof n&&(t.webchat.currentLocale=n),n&&"object"==typeof n&&(n.locale&&"string"==typeof n.locale&&(t.webchat.currentLocale=n.locale),n.unavailable&&"boolean"==typeof n.unavailable&&(t.webchat.isUnavailableOnStart=n.unavailable));try{sessionStorage.setItem("__threadsWidget",JSON.stringify(t.webchat))}catch(e){window.__threadsWidget=JSON.stringify(t.webchat)}var e;t.filename?((e=document.createElement("script")).type="text/javascript",e.async=!0,e.src=t.filename,(t=document.getElementsByTagName("script")[0])?t.parentNode.insertBefore(e,t):document.body.appendChild(e)):console.error("Invalid bundle")}function s(){t("GET",e+"?rnd="+Math.random(),function(e){e=JSON.parse(e);o(e)})}"complete"===document.readyState?s():window.addEventListener("DOMContentLoaded",s,!1)}("settings.json",{});
+  !function(e,n){"use strict";function a(e,t){const n=setInterval(function(){ThreadsWidget&&!ThreadsWidget.isDummy&&(clearInterval(n),ThreadsWidget[e]&&ThreadsWidget[e].apply(void 0,t))},100)}window.ThreadsWidget={},e=e||"/settings.json",ThreadsWidget.isDummy=!0,["hideInvite","version","commitHash","showChat","hideChat","onHideChat","onScenarios","onLoad","on","reInit"].forEach(t=>{ThreadsWidget[t]=(...e)=>{a(t,e)}});i=new XMLHttpRequest;var i,t=function(e,t,n,a){i.onreadystatechange=function(){if(4===i.readyState)if(200===this.status)n(i.response);else{if("function"!=typeof a)throw new Error(i.response);a(i)}},i.open(e,t),i.send()};function o(t){t.webchat&&(t.webchat.filename=t.filename),n&&"string"==typeof n&&(t.webchat.currentLocale=n),n&&"object"==typeof n&&(n.locale&&"string"==typeof n.locale&&(t.webchat.currentLocale=n.locale),n.unavailable&&"boolean"==typeof n.unavailable&&(t.webchat.isUnavailableOnStart=n.unavailable));try{sessionStorage.setItem("__threadsWidget",JSON.stringify(t.webchat))}catch(e){window.__threadsWidget=JSON.stringify(t.webchat)}var e;t.filename?((e=document.createElement("script")).type="text/javascript",e.async=!0,e.src=t.filename,(t=document.getElementsByTagName("script")[0])?t.parentNode.insertBefore(e,t):document.body.appendChild(e)):console.error("Invalid bundle")}function s(){t("GET",e+"?rnd="+Math.random(),function(e){e=JSON.parse(e);o(e)})}"complete"===document.readyState?s():window.addEventListener("DOMContentLoaded",s,!1)}("settings.json",{});
 </script>
 <!-- {/literal} END CHAT -->
 ```
@@ -63,23 +63,21 @@ The settings are unique for each new connection. In the examples of edna SDK the
 - `webchat/uid = <application_uid>`
 - `webchat/websocket = <push server websocket URL>`
 - `webchat/datastore = <datastore URL>`
-- `webchat/history/url = <datastore history URL>`
-- `webchat/unauthorizedHistory/url = <datastore unauthorized history URL>`
-- `webchat/apiUrl = <datastore API URL>`
+- `webchat/backend/history = <datastore history URL>`
+- `webchat/backend/rootUrl = <datastore API URL>`
 
 You will get the values of these parameters from the deployment manager.
 
-**Note:** In case of on-premise deployment of edna Datastore, the parameters `webchat/datastore`, `webchat/history/url`, `webchat/unauthorizedHistory/url`, and `apiUrl` depend on the address of the installed edna Datastore.
+**Note:** In case of on-premise deployment of edna Datastore, the parameters `webchat/datastore`, `webchat/backend/history` and `webchat/backend/rootUrl` depend on the address of the installed edna Datastore.
 
 #### Authorized and unauthorized zones
 
 The chat widget can be in one of the two modes:
 
-1. **Guest mode**. The time of the user session existence are defined by the parameters in `settings.json`. `webchat/unauthorizedHistory`. For example:
+1. **Guest mode**. The time of the user session existence are defined by the parameters in `settings.json`. `webchat/backend/unauthorizedHistory`. For example:
 
     ```
     {
-      "url": "https://url.to.datastore.com/history/unauthorized",
       "count": 20,
       "enable": true,
       "cookie": {"Max-Age": 15552000}
@@ -88,12 +86,11 @@ The chat widget can be in one of the two modes:
 
     where:
 
-    - `url` - Address of the server history endpoint (you get it from your account manager)
     - `count` - The number of messages uploaded per one history request (the request fulfills when the widget loads and when a user scrolling up in chat body);
     - `enable` - Enable/disable history storing;
     - `Max-Age` - Time in second of history storing for the site users
 
-    The session identifier is stored in cookie, the storing parameters are configured in the `webchat/unauthorizedHistory/cookie` object, where the key corresponds to the specifications of the cookie directives.
+    The session identifier is stored in cookie, the storing parameters are configured in the `webchat/backend/unauthorizedHistory/cookie` object, where the key corresponds to the specifications of the cookie directives.
 
 2. **Authorized mode**. The mode can be activated for an authorized website user by passing the unique user identifier to the chat to create a link "edna client" - "website user". The session of such a user is not linked to the current browser tab, the user will see the chat history on any tab where the chat is open. Set the parameter `clientId` in the `settings.json` file in the global JavaScript object [window](https://developer.mozilla.org/ru/docs/Web/API/Window) to pass the unique identifier of the authorized user to the chat. Do this before the chat initialization. The string in the `settings.json` (in its simplest form) can look as follows:
 
@@ -119,7 +116,7 @@ The chat widget can be in one of the two modes:
     window.clientData = `<client data>`;
     ```
 
-    where <client data> is a JSON object converted into a string. As you see in the example, the data is passed in `window.clientData`, as `clientData` was set as the name of the property.
+    where `<client data>` is a JSON object converted into a string. As you see in the example, the data is passed in `window.clientData`, as `clientData` was set as the name of the property.
     Following is an example of passing the client details that consist of `name`, `phone`, `email`, `personal_manager`, and `customField`:
 
     ```js

@@ -415,10 +415,11 @@ Note: the settings that are not described below will be ignored.
 | color | [color](https://developer.mozilla.org/en-US/docs/Web/CSS/color) | Input field text color |
 | fontSize | [font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size) | Font size |
 | fontWeight | [font-weight](https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight) | Font weight |
-| paddingTop | [padding-top](https://developer.mozilla.org/en-US/docs/Web/CSS/padding-top) | Inner top padding of a textarea |
-| paddingBottom | [padding-bottom](https://developer.mozilla.org/en-US/docs/Web/CSS/padding-bottom) | Inner bottom padding of a textarea |
-| paddingLeft | [padding-left](https://developer.mozilla.org/en-US/docs/Web/CSS/padding-left) | Inner left padding of a textarea |
-| paddingRight | [padding-right](https://developer.mozilla.org/en-US/docs/Web/CSS/padding-right) | Inner right padding of a textarea |
+| paddingTop | [padding-top](https://developer.mozilla.org/en-US/docs/Web/CSS/padding-top) | Inner top padding of the input field |
+| paddingBottom | [padding-bottom](https://developer.mozilla.org/en-US/docs/Web/CSS/padding-bottom) | Inner bottom padding of the input field |
+| paddingLeft | [padding-left](https://developer.mozilla.org/en-US/docs/Web/CSS/padding-left) | Inner left padding of the input field |
+| paddingRight | [padding-right](https://developer.mozilla.org/en-US/docs/Web/CSS/padding-right) | Inner right padding of the input field |
+| borderRadius | [border-radius](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius) | Border radius of input field |
 | deleteRecordButtonBackgroundImage | [background-image](https://developer.mozilla.org/en-US/docs/Web/CSS/background-image) | Path to the image of the delete voice message button |
 | playRecordButtonBackgroundImage | [background-image](https://developer.mozilla.org/en-US/docs/Web/CSS/background-image) | Path to the image of the play voice message button |
 | pauseRecordButtonBackgroundImage | [background-image](https://developer.mozilla.org/en-US/docs/Web/CSS/background-image) | Path to the image of the pause voice message button |

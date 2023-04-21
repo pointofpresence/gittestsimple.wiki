@@ -98,7 +98,6 @@ The final value of the key is an object that contains `language code`: `values f
 |8|`ChatMessage.audio.compatibility`|Message that appears in case the browser does not support audio content
 |8|`SocialLinks.text`|Name of the panel with links to social networks and messengers
 |9|`ChatMessage.audio.errorPlayback`|Audio file playback error message
-|9|`webview.loadError`|Message that states there has been an error loading data for webview
 |10|`ChatMessage.audio.errorSpeech`|Speech recognition error message
 |11|`ChatMessage.audio.quoteInfo`|Name of the audio message in quotes
 |12|`ChatMessage.downloadError`|Error message on saving an attachment
@@ -602,13 +601,6 @@ The final value of the key is an object that contains `language code`: `values f
         "button": {
             "ru": "Понятно",
             "en": "Ok"
-        }
-    },
-    "webview": {
-        "loadError": {
-            "ru": "Ошибка загрузки данных",
-            "en": "Error loading data from server",
-            "id": "Error loading data from server"
         }
     },
     "Emoji": {

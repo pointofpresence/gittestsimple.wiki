@@ -17,17 +17,19 @@
 	* [**webchat/wsMaxRetries**](#webchatwsmaxretries)
 	* [**webchat/wsRetryTimeoutMs**](#webchatwsretrytimeoutms)
 * [**Chat availability settings**](#chat-availability-settings)
+	* [**webchat/isUnavailableOnStart**](#webchatisunavailableonstart)
 	* [**webchat/schedule**](#webchatschedule)
 	* [**webchat/schedule/interval**](#webchatscheduleinterval)
 	* [**webchat/activePages**](#webchatactivepages)
 	* [**webchat/isContainerHidden**](#webchatiscontainerhidden)
 * [**Chat behavior settings**](#chat-behavior-settings)
+	* [**webchat/disableClientValidation**](#webchatdisableclientvalidation)
 	* [**webchat/maximizeOnInit**](#webchatmaximizeoninit)
 	* [**webchat/disableQuoting**](#webchatdisablequoting)
 	* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
 	* [**webchat/enableInlineMediaPlayers**](#webchatenableinlinemediaplayers)
 	* [**webchat/typingInterval**](#webchattypinginterval)
-	* [**webchat/enableMobileVoiceMessages**](#webchatenablemobilevoicemessages)
+	* [**webchat/enableVoiceMessages**](#webchatenablevoicemessages)
 * [**Localization**](#localization)
 	* [**webchat/locale**](#webchatlocale)
 	* [**webchat/locales**](#webchatlocales)
@@ -70,7 +72,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-5.2.0.min.js"
+"../../threadswidget-5.8.6.min.js"
 ```
 
 ---
@@ -235,6 +237,17 @@ none
 
 ### **Chat availability settings**
 
+#### **webchat/isUnavailableOnStart**
+
+After loading the page, the chat will be hidden, except when the client had an active thread
+
+*Default value:*
+```
+false
+```
+
+---
+
 #### **webchat/schedule**
 
 Chat availability settings
@@ -283,6 +296,17 @@ false
 
 
 ### **Chat behavior settings**
+
+#### **webchat/disableClientValidation**
+
+A setting that allows you to disable client id validation.
+
+*Default value:*
+```
+false
+```
+
+---
 
 #### **webchat/maximizeOnInit**
 
@@ -339,7 +363,7 @@ Send a notification to the operator about the user typing a message no more ofte
 
 ---
 
-#### **webchat/enableMobileVoiceMessages**
+#### **webchat/enableVoiceMessages**
 
 Allow clients to record voice messages (make sure the Send button is enabled)
 
@@ -510,7 +534,7 @@ The name of the property of the `window` object that contains the client data of
 
 #### **webchat/extendedAuth**
 
-Extended authorization parameters. For more details, refer to the [Widget installation](Widget-installation#Extended-authorization) article.
+Extended authorization parameters. For more details, refer to the [Widget installation](Widget-installation#extended-authorization-optional) article.
 
 *Default value:*
 ```

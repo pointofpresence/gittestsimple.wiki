@@ -17,17 +17,19 @@
 	* [**webchat/wsMaxRetries**](#webchatwsmaxretries)
 	* [**webchat/wsRetryTimeoutMs**](#webchatwsretrytimeoutms)
 * [**Настройки доступности Чата**](#user-content-Настройки-доступности-Чата)
+	* [**webchat/isUnavailableOnStart**](#webchatisunavailableonstart)
 	* [**webchat/schedule**](#webchatschedule)
 	* [**webchat/schedule/interval**](#webchatscheduleinterval)
 	* [**webchat/activePages**](#webchatactivepages)
 	* [**webchat/isContainerHidden**](#webchatiscontainerhidden)
 * [**Настройки поведения Чата**](#user-content-Настройки-поведения-Чата)
+	* [**webchat/disableClientValidation**](#webchatdisableclientvalidation)
 	* [**webchat/maximizeOnInit**](#webchatmaximizeoninit)
 	* [**webchat/disableQuoting**](#webchatdisablequoting)
 	* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
 	* [**webchat/enableInlineMediaPlayers**](#webchatenableinlinemediaplayers)
 	* [**webchat/typingInterval**](#webchattypinginterval)
-	* [**webchat/enableMobileVoiceMessages**](#webchatenablemobilevoicemessages)
+	* [**webchat/enableVoiceMessages**](#webchatenablevoicemessages)
 * [**Локализация**](#user-content-Локализация)
 	* [**webchat/locale**](#webchatlocale)
 	* [**webchat/locales**](#webchatlocales)
@@ -67,7 +69,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-5.2.0.min.js"
+"../../threadswidget-5.8.6.min.js"
 ```
 
 ---
@@ -232,6 +234,17 @@ false
 
 ### **Настройки доступности Чата**
 
+#### **webchat/isUnavailableOnStart**
+
+После загрузки страницы Чат будет скрыт, кроме случаев, когда у клиента был активный тред
+
+*По умолчанию:*
+```
+false
+```
+
+---
+
 #### **webchat/schedule**
 
 Настройки доступности Чата
@@ -280,6 +293,17 @@ false
 
 
 ### **Настройки поведения Чата**
+
+#### **webchat/disableClientValidation**
+
+Настройка, позволяющая отключить строгий режим валидации клиентских идентификаторов
+
+*По умолчанию:*
+```
+false
+```
+
+---
 
 #### **webchat/maximizeOnInit**
 
@@ -336,7 +360,7 @@ true
 
 ---
 
-#### **webchat/enableMobileVoiceMessages**
+#### **webchat/enableVoiceMessages**
 
 Разрешать клиенту записывать голосовые сообщения (убедитесь, что кнопка отправки включена)
 
@@ -507,7 +531,7 @@ false
 
 #### **webchat/extendedAuth**
 
-Параметры расширенной авторизации. Подробное описание в разделе [Интеграции виджета](Интеграция-виджета-чата#Расширенная-авторизация)
+Параметры расширенной авторизации. Подробное описание в разделе [Интеграции виджета](Интеграция-виджета-чата#расширенная-авторизация-опционально)
 
 *По умолчанию:*
 ```
