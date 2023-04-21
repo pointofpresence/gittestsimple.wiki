@@ -23,7 +23,7 @@ In this article, we will cover instructions for setting up and enabling the chat
 
 **Important: the widget version cannot be more recent than the version of the app backend**
 
-### 3. Place the widget file `threadswidget-5.8.6.min.js` in the root or any directory of your site.
+### 3. Place the widget file `threadswidget-5.8.7.min.js` in the root or any directory of your site.
 
 ### 4. Download the sample configuration file [`settings.json`](https://github.com/pointofpresence/gittestsimple/tree/main/examples/Standard/settings.json)
 

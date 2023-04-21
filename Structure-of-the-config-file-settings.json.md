@@ -72,7 +72,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-5.8.6.min.js"
+"../../threadswidget-5.8.7.min.js"
 ```
 
 ---
