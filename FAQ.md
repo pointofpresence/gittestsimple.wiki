@@ -16,7 +16,7 @@ You can get the updated code as follows:
 
 > **Important!** The widget version must not be higher than the app backend version.
 
-1. Obtain the `threadswidget-5.100500.0.min.js` file and place it in the same directory where the previous chat version was located (it can be the root folder of the site/the site catalog).
+1. Obtain the `threadswidget-5.100500.1.min.js` file and place it in the same directory where the previous chat version was located (it can be the root folder of the site/the site catalog).
 
 2. In the `settings.json` configuration file, change the `filename` value – the difference will only be in the widget version specified in the name.
 
@@ -28,10 +28,10 @@ You can get the updated code as follows:
     "filename": "../../threadswidget-3.28.0.min.js",
     ```
 
-    You have downloaded the 5.100500.0 version of the widget, so you change the value as follows:
+    You have downloaded the 5.100500.1 version of the widget, so you change the value as follows:
     
     ```js
-    "filename": "../../threadswidget-5.100500.0.min.js",
+    "filename": "../../threadswidget-5.100500.1.min.js",
     ```
 
 In some cases, if specified in [release notes](https://github.com/pointofpresence/gittestsimple/releases), you need to update the widget initialization code. The code is available in the documentation: the **Widget code** section in the **Widget installation** article.
