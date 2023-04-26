@@ -72,7 +72,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-5.100500.1.min.js"
+"../../threadswidget-5.100500.2.min.js"
 ```
 
 ---
@@ -415,7 +415,7 @@ false
 
 #### **webchat/chatHeader**
 
-Chat [header](Configuration-of-appearance-theme#chatheader) settings
+Chat [header](Theme_settings#chatheader) settings
 
 *Default value:*
 ```
