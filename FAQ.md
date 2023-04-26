@@ -16,7 +16,7 @@ You can get the updated code as follows:
 
 > **Important!** The widget version must not be higher than the app backend version.
 
-1. Obtain the `threadswidget-5.8.1.min.js` file and place it in the same directory where the previous chat version was located (it can be the root folder of the site/the site catalog).
+1. Obtain the `threadswidget-5.100500.0.min.js` file and place it in the same directory where the previous chat version was located (it can be the root folder of the site/the site catalog).
 
 2. In the `settings.json` configuration file, change the `filename` value – the difference will only be in the widget version specified in the name.
 
@@ -28,10 +28,10 @@ You can get the updated code as follows:
     "filename": "../../threadswidget-3.28.0.min.js",
     ```
 
-    You have downloaded the 5.8.1 version of the widget, so you change the value as follows:
+    You have downloaded the 5.100500.0 version of the widget, so you change the value as follows:
     
     ```js
-    "filename": "../../threadswidget-5.8.1.min.js",
+    "filename": "../../threadswidget-5.100500.0.min.js",
     ```
 
 In some cases, if specified in [release notes](https://github.com/pointofpresence/gittestsimple/releases), you need to update the widget initialization code. The code is available in the documentation: the **Widget code** section in the **Widget installation** article.
@@ -167,7 +167,7 @@ You can change the standard image ("cloud") to your own one that matches your we
 
 ---
 
-You can use a custom button to open/hide the chat instead of the standard start button. To switch the chat to the mode without the standard start button, set the `isContainerHidden` parameter in the `settings.json` configuration file to `true`. To see the example of the file, go [here](https://github.com/pointofpresence/gittestsimple/tree/master/examples/Custom%20button 'Кастомная кнопка').
+You can use a custom button to open/hide the chat instead of the standard start button. To switch the chat to the mode without the standard start button, set the `isContainerHidden` parameter in the `settings.json` configuration file to `true`. To see the example of the file, go [here](https://github.com/pointofpresence/gittestsimple/tree/main/examples/Custom%20button 'Кастомная кнопка').
 
 When using a custom button, you need to ensure the implementation of standard business cases for the chat users.
 To do this, ensure that these methods are called by embedding them in the code of your site page.
@@ -183,7 +183,7 @@ Optional scripts (use them if you want to apply these features)
 3. Forcibly hide the chat at any moment. The `ThreadsWidget.hideChat()` method is used.
 
 See additional descriptions of the API methods in the [[Methods and properties of API]] article.
-See the examples of embedding the methods in the code in the `example.html` file [here](https://github.com/pointofpresence/gittestsimple/tree/master/examples/Custom%20button 'Custom button').
+See the examples of embedding the methods in the code in the `example.html` file [here](https://github.com/pointofpresence/gittestsimple/tree/main/examples/Custom%20button 'Custom button').
 
 ---
 
@@ -205,7 +205,7 @@ You can configure tests in `settings.json` as well. To do this, specify the foll
 - The language code
 - The value for this language
 
-See the example of the file [here](https://github.com/pointofpresence/gittestsimple/tree/master/examples/Locale 'Localization').
+See the example of the file [here](https://github.com/pointofpresence/gittestsimple/tree/main/examples/Locale 'Localization').
 
 For more details on localization processes, refer to the [[Setting up language localization]] article.
 
@@ -221,7 +221,7 @@ For more details on localization processes, refer to the [[Setting up language l
 ---
 
 You specify the widget theme in the `theme` section of the `settings.json` file.
-See the example of the theme configuration for individual chat components [here](https://github.com/pointofpresence/gittestsimple/tree/master/examples/Theming 'Theming'). In the example, the following settings are shown:
+See the example of the theme configuration for individual chat components [here](https://github.com/pointofpresence/gittestsimple/tree/main/examples/Theming 'Theming'). In the example, the following settings are shown:
 
 - Size of the chat area
 - Chat's background color

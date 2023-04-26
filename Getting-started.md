@@ -23,9 +23,9 @@ In this article, we will cover instructions for setting up and enabling the chat
 
 **Important: the widget version cannot be more recent than the version of the app backend**
 
-### 3. Place the widget file `threadswidget-5.8.1.min.js` in the root or any directory of your site.
+### 3. Place the widget file `threadswidget-5.100500.0.min.js` in the root or any directory of your site.
 
-### 4. Download the sample configuration file [`settings.json`](https://github.com/pointofpresence/gittestsimple/tree/master/examples/Standard/settings.json)
+### 4. Download the sample configuration file [`settings.json`](https://github.com/pointofpresence/gittestsimple/tree/main/examples/Standard/settings.json)
 
 Place the `settings.json` file in the same directory where the web chat is located.
 You configure all widget settings in this file. You will need to specify the path to it later when initializing the widget (step 9).
@@ -117,7 +117,7 @@ The app's service worker config will remain available on the **General** tab of 
 
 </details>
 
-1. Download [firebase-messaging-sw.js](https://github.com/pointofpresence/gittestsimple/tree/master/examples/Standard/firebase-messaging-sw.js).
+1. Download [firebase-messaging-sw.js](https://github.com/pointofpresence/gittestsimple/tree/main/examples/Standard/firebase-messaging-sw.js).
 
 2. Configure the file. In `config`, specify the parameters of service worker for the widget:
 
@@ -150,7 +150,7 @@ The app's service worker config will remain available on the **General** tab of 
 
 5. Place the `firebase-messaging-sw.js` file in the root of the website. This script must be available here: `http(s)://****/firebase-messaging-sw.js` (where `****` is the domain that is being configured).
 
-### 8. Download the [web-notification-sw.js](https://github.com/pointofpresence/gittestsimple/tree/master/examples/Standard/web-notification-sw.js) file.
+### 8. Download the [web-notification-sw.js](https://github.com/pointofpresence/gittestsimple/tree/main/examples/Standard/web-notification-sw.js) file.
 
 Place the `web-notification-sw.js` file in the root of the website. This script must be available here: `http(s)://****/web-notification-sw.js` (where `****` is the domain that is being configured).
 This is required for the browser web notifications about new messages in the widget to operate properly.
